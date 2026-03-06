@@ -63,6 +63,8 @@ https://gitlab.com/nvtskV31/terraform-infra
 ```
 https://gitlab.com/nvtskV31/terraform-infra/-/merge_requests/2
 ```
+*скрин MR - [img/MR-atlantis](img/MR-atlantis.JPG)*
+
 ```mermaid
 sequenceDiagram
 
